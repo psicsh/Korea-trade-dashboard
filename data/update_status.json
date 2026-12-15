@@ -1,12 +1,12 @@
 {
   "status": "success",
   "mode": "monthly-update",
-  "checked_at_utc": "2026-11-22T06:46:24.232444+00:00",
-  "target_period": "2026-10",
+  "checked_at_utc": "2026-12-15T19:31:48.453237+00:00",
+  "target_period": "2026-11",
   "changed": {
-    "monthly": false,
-    "region": false,
-    "industry": false
+    "monthly": true,
+    "region": true,
+    "industry": true
   },
   "industry": "완료"
 }
