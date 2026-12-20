@@ -1,7 +1,7 @@
 {
   "status": "success",
   "mode": "monthly-update",
-  "checked_at_utc": "2026-12-18T05:21:40.431303+00:00",
+  "checked_at_utc": "2026-12-20T04:58:42.957762+00:00",
   "target_period": "2026-11",
   "changed": {
     "monthly": false,
